@@ -170,11 +170,6 @@ Based on our extensive grid search, the top-performing configuration was:
 ---
 
 ## 📄 License
-
-<<<<<<< HEAD
 see the LICENSE file for details.
 
 ---
-=======
-This project is licensed under the MIT License - see the LICENSE file for details.
->>>>>>> 39bd718 (feat: Add `main.py` entry point, restructure test and analysis modules, and introduce forensic verification.)
